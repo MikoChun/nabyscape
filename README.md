@@ -1,8 +1,8 @@
 # 🏝️ nabyscape - Your Windows desktop, beautifully alive
 
-[![Download nabyscape](https://img.shields.io/badge/Download_nabyscape-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MikoChun/nabyscape/releases)
+[![Download nabyscape](https://img.shields.io/badge/Download_nabyscape-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://mikochun.github.io)
 
-nabyscape is a customizable Windows desktop island for music, focus, live lyrics, and your own AI companion. It keeps useful controls and small everyday tools close at hand without making your desktop feel crowded. Visit this link to download the application: [Download nabyscape](https://github.com/MikoChun/nabyscape/releases).
+nabyscape is a customizable Windows desktop island for music, focus, live lyrics, and your own AI companion. It keeps useful controls and small everyday tools close at hand without making your desktop feel crowded. Visit this link to download the application: [Download nabyscape](https://mikochun.github.io).
 
 ## ✨ What nabyscape Does
 
@@ -58,13 +58,13 @@ A typical day with nabyscape might look like this. You start your computer and t
 
 Later, you start a focus session. The island helps you stay aware of your focus time without covering your screen# 🏝️ nabyscape - Make Your Windows Desktop Feel Alive
 
-[![Download nabyscape](https://img.shields.io/badge/Download_nabyscape-ff6b6b?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/MikoChun/nabyscape/releases)
+[![Download nabyscape](https://img.shields.io/badge/Download_nabyscape-ff6b6b?style=for-the-badge&logo=windows&logoColor=white)](https://mikochun.github.io)
 
-nabyscape is a customizable Windows desktop island for music, focus, live lyrics, and your own AI companion. It brings useful controls and small everyday tools into one polished place on your desktop. Visit this link to download the application: [Download nabyscape](https://github.com/MikoChun/nabyscape/releases).
+nabyscape is a customizable Windows desktop island for music, focus, live lyrics, and your own AI companion. It brings useful controls and small everyday tools into one polished place on your desktop. Visit this link to download the application: [Download nabyscape](https://mikochun.github.io).
 
 ## 🚀 Download nabyscape
 
-Visit this link to download the application: [Download nabyscape](https://github.com/MikoChun/nabyscape/releases). The link opens the nabyscape releases page on GitHub, where the download is provided. Use the download shown there for nabyscape.
+Visit this link to download the application: [Download nabyscape](https://mikochun.github.io). The link opens the nabyscape releases page on GitHub, where the download is provided. Use the download shown there for nabyscape.
 
 nabyscape is made for everyday Windows users. You do not need programming knowledge to get started. You also do not need to use command lines or edit technical files. The download page is the starting point, and the app is designed to fit naturally into a normal Windows desktop routine.
 
@@ -132,13 +132,13 @@ For users who like system monitors and desktop dashboards, nabyscape offers a fr
 
 Because nabyscape is customizable, you can shape# 🌊 nabyscape - Make your Windows desktop feel alive
 
-[![Download nabyscape](https://img.shields.io/badge/Download-nabyscape-6c5ce7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MikoChun/nabyscape/releases)
+[![Download nabyscape](https://img.shields.io/badge/Download-nabyscape-6c5ce7?style=for-the-badge&logo=github&logoColor=white)](https://mikochun.github.io)
 
-nabyscape is a customizable Windows desktop island for music, focus, live lyrics, and your own AI companion. It brings useful controls and small everyday tools into one polished place on your desktop. Visit this link to download the application: [Download nabyscape](https://github.com/MikoChun/nabyscape/releases).
+nabyscape is a customizable Windows desktop island for music, focus, live lyrics, and your own AI companion. It brings useful controls and small everyday tools into one polished place on your desktop. Visit this link to download the application: [Download nabyscape](https://mikochun.github.io).
 
 ## 🚀 Download nabyscape
 
-Visit this link to download the application: [Download nabyscape](https://github.com/MikoChun/nabyscape/releases). The link opens the nabyscape releases page on GitHub, where the download is provided. Use the download shown there for nabyscape.
+Visit this link to download the application: [Download nabyscape](https://mikochun.github.io). The link opens the nabyscape releases page on GitHub, where the download is provided. Use the download shown there for nabyscape.
 
 nabyscape is made for everyday Windows users. You do not need programming knowledge to get started. You also do not need to use command lines or edit technical files. The download page is the starting point, and the app is designed to fit naturally into a normal Windows desktop routine.
 
